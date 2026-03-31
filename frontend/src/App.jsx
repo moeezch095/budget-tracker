@@ -1,4 +1,3 @@
-// frontend/src/App.jsx
 
 import { useState, useEffect } from 'react';
 import TransactionForm from './components/TransactionForm';
@@ -7,7 +6,7 @@ import Summary from './components/Summary';
 import CategoryChart from './components/CategoryChart';
 import './App.css';
 
-// API functions import karo
+// API functions import 
 import { 
   getAllTransactions, 
   createTransaction, 
@@ -25,7 +24,7 @@ function App() {
     fetchTransactions();
   }, []);
 
-  // ✅ FUNCTION 1: Sare transactions fetch karo
+  // FUNCTION 1: Sare transactions fetch karo
   const fetchTransactions = async () => {
     try {
       setLoading(true);
@@ -40,20 +39,20 @@ function App() {
     }
   };
 
-  // ✅ FUNCTION 2: Naya transaction add karo
+  // FUNCTION 2: Naya transaction add karo
   const handleAddTransaction = async (newTransaction) => {
     try {
       const addedTransaction = await createTransaction(newTransaction);
       // State mein add karo
       setTransactions([addedTransaction, ...transactions]);
-      alert('✅ Transaction add ho gaya!');
+      alert(' Transaction add ho gaya!');
     } catch (err) {
-      alert('❌ Transaction add nahi hua. Try again!');
+      alert(' Transaction add nahi hua. Try again!');
       console.error(err);
     }
   };
 
-  // ✅ FUNCTION 3: Transaction delete karo
+  //  FUNCTION 3: Transaction delete karo
   const handleDeleteTransaction = async (id) => {
     const confirmDelete = window.confirm('Kya aap sure hain?');
     if (!confirmDelete) return;
@@ -62,9 +61,9 @@ function App() {
       await deleteTransaction(id);
       // State se remove karo
       setTransactions(transactions.filter(t => t._id !== id));
-      alert('✅ Transaction delete ho gaya!');
+      alert(' Transaction delete ho gaya!');
     } catch (err) {
-      alert('❌ Transaction delete nahi hua. Try again!');
+      alert(' Transaction delete nahi hua. Try again!');
       console.error(err);
     }
   };
@@ -83,7 +82,7 @@ function App() {
   if (error) {
     return (
       <div className="error-container">
-        <h2>❌ Error</h2>
+        <h2> Error</h2>
         <p>{error}</p>
         <button onClick={fetchTransactions} className="btn-primary">
           Retry
@@ -95,7 +94,7 @@ function App() {
   return (
     <div className="App">
       <header>
-        <h1>💰 Budget Tracker</h1>
+        <h1> Budget Tracker</h1>
         <p>“Track your income and expenses.”</p>
       </header>
 
@@ -119,5 +118,5 @@ function App() {
   );
 }
 
-// ⭐ YEH LINE ZAROORI HAI - DEFAULT EXPORT
+// YEH LINE ZAROORI HAI - DEFAULT EXPORT
 export default App;

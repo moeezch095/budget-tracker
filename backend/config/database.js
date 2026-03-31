@@ -1,4 +1,4 @@
-// backend/config/database.js
+
 
 const mongoose = require("mongoose");
 
@@ -20,5 +20,5 @@ const connectDB = async () => {
   }
 };
 
-// 🔥 MOST IMPORTANT — FUNCTION EXPORT KARO!
+//  MOST IMPORTANT — FUNCTION EXPORT KARO!
 module.exports = connectDB;

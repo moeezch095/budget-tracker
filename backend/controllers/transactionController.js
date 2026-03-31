@@ -2,7 +2,7 @@
 
 const Transaction = require('../models/Transaction');
 
-// ✅ CONTROLLER 1: Sare transactions get karo
+// CONTROLLER 1: Sare transactions get karo
 const getAllTransactions = async (req, res) => {
   try {
     // Database se sare transactions fetch karo
@@ -18,7 +18,7 @@ const getAllTransactions = async (req, res) => {
   }
 };
 
-// ✅ CONTROLLER 2: Naya transaction add karo
+//  CONTROLLER 2: Naya transaction add karo
 const createTransaction = async (req, res) => {
   try {
     const { title, amount, category, type } = req.body;
@@ -61,7 +61,7 @@ const createTransaction = async (req, res) => {
   }
 };
 
-// ✅ CONTROLLER 3: Transaction delete karo
+//  CONTROLLER 3: Transaction delete karo
 const deleteTransaction = async (req, res) => {
   try {
     const { id } = req.params;

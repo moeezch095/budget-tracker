@@ -1,11 +1,11 @@
-// frontend/src/api/transactionAPI.js
+
 
 import axios from 'axios';
 
 // Backend ka URL
 const API_URL = 'http://localhost:5000/api/transactions';
 
-// 📡 API FUNCTION 1: Sare transactions get karo
+// API FUNCTION 1: Sare transactions get karo
 export const getAllTransactions = async () => {
   try {
     const response = await axios.get(API_URL);
@@ -16,7 +16,7 @@ export const getAllTransactions = async () => {
   }
 };
 
-// 📡 API FUNCTION 2: Naya transaction add karo
+//  API FUNCTION 2: Naya transaction add karo
 export const createTransaction = async (transactionData) => {
   try {
     const response = await axios.post(API_URL, transactionData);
@@ -27,7 +27,7 @@ export const createTransaction = async (transactionData) => {
   }
 };
 
-// 📡 API FUNCTION 3: Transaction delete karo
+//  API FUNCTION 3: Transaction delete karo
 export const deleteTransaction = async (id) => {
   try {
     const response = await axios.delete(`${API_URL}/${id}`);

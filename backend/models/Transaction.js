@@ -1,8 +1,8 @@
-// backend/models/Transaction.js
+
 
 const mongoose = require('mongoose');
 
-// Schema define karo - yeh batata hai data kaisa hoga
+// Schema 
 const transactionSchema = new mongoose.Schema(
   {
     // Title field
@@ -35,11 +35,11 @@ const transactionSchema = new mongoose.Schema(
     }
   },
   {
-    timestamps: true  // Automatically createdAt aur updatedAt add karega
+    timestamps: true  // A
   }
 );
 
-// Model banao - yeh database table jaise hai
+
 const Transaction = mongoose.model('Transaction', transactionSchema);
 
 module.exports = Transaction;

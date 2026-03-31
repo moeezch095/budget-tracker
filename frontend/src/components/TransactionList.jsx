@@ -1,4 +1,4 @@
-// frontend/src/components/TransactionList.jsx
+
 
 function TransactionList({ transactions, onDelete }) {
   // Date ko readable format mein convert karo
